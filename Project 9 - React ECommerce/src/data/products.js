@@ -1,0 +1,51 @@
+// src/data/products.js
+export const products = [
+    {
+        id: 1,
+        name: 'Wireless Headset Pro',
+        price: 99.99,
+        description: 'Premium wireless headset with noise cancellation and 20hr battery life.',
+        image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+        category: 'Audio',
+    },
+    {
+        id: 2,
+        name: 'Mechanical RGB Keyboard',
+        price: 79.99,
+        description: 'Tactile mechanical keyboard with customizable RGB lighting and anti-ghosting.',
+        image: 'https://images.unsplash.com/photo-1587829741301-dc798b83add3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+        category: 'Peripherals',
+    },
+    {
+        id: 3,
+        name: 'Ergonomic Gaming Mouse',
+        price: 49.99,
+        description: 'Lightweight ergonomic mouse with 16000 DPI sensor and programmable buttons.',
+        image: 'https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+        category: 'Peripherals',
+    },
+    {
+        id: 4,
+        name: '27" 4K UHD Monitor',
+        price: 299.99,
+        description: 'Crystal-clear 4K display with HDR10, 95% DCI-P3, and adjustable stand.',
+        image: 'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+        category: 'Displays',
+    },
+    {
+        id: 5,
+        name: 'Ultrabook Laptop',
+        price: 999.99,
+        description: 'Slim and powerful ultrabook with 16GB RAM, 512GB SSD, and 14" OLED display.',
+        image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+        category: 'Computing',
+    },
+    {
+        id: 6,
+        name: 'Bluetooth Speaker X1',
+        price: 149.99,
+        description: 'Portable Bluetooth speaker with 360° sound, IPX7 waterproof, and 24hr playtime.',
+        image: 'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+        category: 'Audio',
+    },
+];
