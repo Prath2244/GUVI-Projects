@@ -1,0 +1,65 @@
+/* src/index.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #111;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.btn-success {
+    background-color: #00ff88 !important;
+    border-color: #00ff88 !important;
+    color: #111 !important;
+}
+
+.btn-success:hover {
+    background-color: #00cc6e !important;
+    border-color: #00cc6e !important;
+}
+
+.btn-outline-success {
+    border-color: #00ff88 !important;
+    color: #00ff88 !important;
+}
+
+.btn-outline-success:hover {
+    background-color: #00ff88 !important;
+    color: #111 !important;
+}
+
+.text-success-custom {
+    color: #00ff88 !important;
+}
+
+.bg-dark-custom {
+    background-color: #1a1a1a !important;
+}
+
+.border-success-custom {
+    border-bottom: 4px solid #00ff88 !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00ff88;
+    border-radius: 4px;
+}
