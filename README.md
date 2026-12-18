@@ -134,3 +134,35 @@ Your task is to design and develop a live news web application using React and a
 * **Responsive Layout:** Design a structured layout that adapts to various screen sizes.
 
 ---
+
+## Project 9
+**Task:**
+Your task is to build a Todo List application using React, leveraging various hooks such as useState(), useEffect(), and useRef(). This project will involve creating a user interface for adding, editing, and deleting tasks, managing the state of the tasks, and persisting the task data in local storage. You will also implement features like filtering tasks by their completion status and optimizing the app's performance using React’s hooks.
+
+**Objectives:**
+* **Task Management:** Create a user interface for managing tasks, including functionalities to add, edit, delete, and mark tasks as complete or incomplete. 
+* **State Management:** Use React’s useState() to manage the state of tasks within the application. 
+* **Data Persistence:** Implement data persistence using localStorage to ensure tasks are saved and accessible across sessions. 
+* **Filtering Tasks:** Add functionality to filter tasks based on their completion status (e.g., All, Completed, Incomplete). 
+* **Performance Optimization:** Utilize React hooks like useEffect() and useRef() to optimize the app’s performance and manage side effects.
+
+**Requirements:**
+* **React Components:** Build the Todo List application using React components for a modular and maintainable codebase. 
+* **Task Interface:** Provide an intuitive user interface for users to add new tasks, edit existing ones, delete tasks, and toggle their completion status. 
+
+**State and Side Effects:**
+Use useState() to handle the task list and individual task states.
+Use useEffect() to synchronize the task list with localStorage, ensuring tasks are persisted between sessions.
+
+* **Data Persistence:** Implement logic to save tasks to localStorage on state changes and retrieve them when the app initializes. 
+* **Filtering Functionality:** Create a feature to filter tasks by their completion status, allowing users to view all tasks, only completed tasks, or only incomplete tasks. 
+* **Performance Optimization:** Utilize useRef() for managing references to elements or values without triggering re-renders, ensuring optimal performance. 
+* **Responsive Design:** Ensure the application is responsive and user-friendly on both desktop and mobile devices.
+
+**Deliverables:**
+* **Todo List Component:** A React component structure for managing and displaying tasks.
+* **State Management:** Effective use of useState() for handling task states.
+* **Persistence Logic:** Integration of localStorage to persist tasks across sessions.
+* **Filtering Feature:** Functionality to filter tasks by completion status.
+* **Performance Optimization:** Usage of useEffect() and useRef() for side effects and performance enhancement.
+* **Responsive Layout:** A responsive and accessible design for the Todo List application, suitable for various screen sizes.
