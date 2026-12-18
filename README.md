@@ -149,11 +149,6 @@ Your task is to build a Todo List application using React, leveraging various ho
 **Requirements:**
 * **React Components:** Build the Todo List application using React components for a modular and maintainable codebase. 
 * **Task Interface:** Provide an intuitive user interface for users to add new tasks, edit existing ones, delete tasks, and toggle their completion status. 
-
-**State and Side Effects:**
-* Use useState() to handle the task list and individual task states.
-* Use useEffect() to synchronize the task list with localStorage, ensuring tasks are persisted between sessions.
-
 * **Data Persistence:** Implement logic to save tasks to localStorage on state changes and retrieve them when the app initializes. 
 * **Filtering Functionality:** Create a feature to filter tasks by their completion status, allowing users to view all tasks, only completed tasks, or only incomplete tasks. 
 * **Performance Optimization:** Utilize useRef() for managing references to elements or values without triggering re-renders, ensuring optimal performance. 
