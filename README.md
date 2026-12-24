@@ -161,3 +161,33 @@ Your task is to build a Todo List application using React, leveraging various ho
 * **Filtering Feature:** Functionality to filter tasks by completion status.
 * **Performance Optimization:** Usage of useEffect() and useRef() for side effects and performance enhancement.
 * **Responsive Layout:** A responsive and accessible design for the Todo List application, suitable for various screen sizes.
+
+---
+
+## Project 10
+**Task:**
+Your task is to build a comprehensive Live Weather Application using React and an external weather API. This project involves setting up the user interface, integrating the weather API, and managing the application state using React hooks. You will create features to display current weather conditions, search for weather data by city, and provide a five-day weather forecast. Additionally, you will implement error handling, loading spinners, and responsive design to enhance the user experience.
+
+**Objectives:**
+* **API Integration:** Integrate with an external weather API to fetch live weather data for current conditions and a five-day forecast. 
+* **User Interface:** Build an intuitive and responsive UI to display weather information and allow users to search for weather data by city. 
+* **State Management:** Use React hooks (useState(), useEffect(), useRef()) to manage state and handle asynchronous data fetching. 
+* **Additional Features:** Implement search functionality, error handling, loading spinners, and responsive design for a seamless user experience.
+
+**Requirements:**
+* **React Components:** Structure the application using React components for modularity and maintainability. 
+* **Weather Display:** Display current weather conditions (temperature, humidity, weather description) and a five-day forecast. 
+* **Search Functionality:** Allow users to search for weather data by entering different city names. 
+* **State and Side Effects:** Use useState() for managing state, useEffect() for data fetching and side effects, and useRef() for performance optimization. 
+* **Error Handling:** Implement robust error handling for API requests and user inputs, displaying user-friendly messages. 
+* **Loading Indicators:** Add loading spinners to indicate when data is being fetched. 
+* **Responsive Design:** Ensure the application is mobile-friendly and responsive across various screen sizes.
+
+**Deliverables:**
+* **Complete React Application:** A fully functional React project with all necessary dependencies and components.
+* **API Integration:** Successful integration with the external weather API to fetch and display live weather data.
+* **Search and Forecast Features:** Working search functionality and a detailed five-day weather forecast component.
+* **Enhanced UI:** A responsive and visually appealing user interface with loading indicators and error messages.
+* **Robust State Management:** Effective use of React hooks to manage state, side effects, and performance optimizations.
+* **Error Handling:** Comprehensive error handling to manage various user and network scenarios.
+
